@@ -28,6 +28,4 @@ jobs:
       - name: Run ASTD Banner Alert
         env:
           DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
-          BANNER_API_URL: ${{ vars.BANNER_API_URL }}
-        run: python banner_alert.py
-        
+        run: python bot.py
